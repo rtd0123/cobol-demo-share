@@ -9,3 +9,6 @@ Thumbs.db
 *.tmp
 *.bak
 *.swp
+
+# 共有用リポジトリ設定手順書（元リポジトリのみで管理）
+SHARE-REPOSITORY-SETUP.md
